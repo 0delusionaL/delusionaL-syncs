@@ -29,7 +29,7 @@ public final class LyricsService implements AutoCloseable {
 	});
 	private final Map<String, Entry> cache = new LinkedHashMap<>(16, 0.75f, true) {
 		@Override
-		protected boolean removeEldestEntry(Map.Entry<String, Entry> eldest) {
+		protected boolean removeEldestEntry(Map.Entry<String, LyricsService.Entry> eldest) {
 			return size() > CACHE_SIZE;
 		}
 	};
