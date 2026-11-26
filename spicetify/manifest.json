@@ -1,0 +1,11 @@
+{
+  "name": "delusional_sync_searcher",
+  "description": "Sends the current Spotify track, playback position, next track and Spotify lyrics to the Minecraft mod Delusional Sync (local WebSocket on 127.0.0.1:24850).",
+  "preview": "",
+  "main": "delusional_sync_searcher.js",
+  "readme": "README.md",
+  "authors": [
+    { "name": "0delusionaL", "url": "https://github.com/0delusionaL" }
+  ],
+  "tags": ["minecraft", "lyrics", "sync"]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "delusional_sync",
+  "version": "${version}",
+  "name": "Delusional Sync",
+  "description": "Synced Spotify lyrics floating in your Minecraft world. Works with the Spicetify plugin delusional_sync_searcher.",
+  "authors": ["0delusionaL"],
+  "license": "MIT",
+  "icon": "assets/delusional_sync/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.delusional.sync.client.SyncClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "iris": "*"
+  }
+}
